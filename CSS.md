@@ -1,0 +1,156 @@
+## Código CSS
+### Estilos do Site
+
+```css
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos gerais do corpo */
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color: #e0e7ff; /* Azul-pálido */
+    color: #343a40; /* Cinza escuro para texto */
+    margin: 0;
+}
+
+/* Estilos do cabeçalho */
+header {
+    background: #0f52ba; /* Azul-safira */
+    color: #fff;
+    padding: 1rem 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+header h1 {
+    font-size: 1.8rem;
+}
+
+/* Estilos da navegação */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #adb5bd; /* Cinza claro para hover */
+}
+
+/* Estilos da seção hero */
+.hero {
+    text-align: center;
+    padding: 4rem 1rem;
+    background: #1c355e; /* Azul-chetwode */
+    color: #fff;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Estilos do bloco de chamada para ação na seção hero */
+.hero .cta {
+    background: #0f52ba; /* Azul-safira */
+    padding: 2rem;
+    border-radius: 5px;
+    margin-top: 2rem;
+}
+
+.hero .cta h3 {
+    margin-bottom: 1rem;
+}
+
+.hero .cta p {
+    margin-bottom: 1rem;
+}
+
+.hero .cta-button {
+    display: inline-block;
+    padding: 0.7rem 1.5rem;
+    background: #198754; /* Verde elegante */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.hero .cta-button:hover {
+    background: #146c43; /* Verde mais escuro para hover */
+}
+
+/* Estilos gerais das seções */
+section {
+    padding: 2rem 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Estilos do contêiner de preços */
+.pricing-container {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+/* Estilos dos planos de assinatura */
+.plan {
+    background: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    max-width: 300px;
+    flex: 1;
+}
+
+.plan h3 {
+    margin-bottom: 1rem;
+    color: #0f52ba; /* Azul-safira */
+}
+
+/* Estilos do contêiner do formulário */
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.form-container iframe {
+    width: 100%;
+    border: none;
+}
+
+/* Estilos do rodapé */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: #343a40; /* Cinza escuro */
+    color: #adb5bd; /* Cinza claro */
+}
+```
+
+---
