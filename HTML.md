@@ -1,0 +1,77 @@
+---
+
+## Código HTML
+### Estrutura Principal
+
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acervo Digital</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="iconedepasta.png">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Acervo Digital</h1>
+            <nav>
+                <ul>
+                    <li><a href="#pricing">Assinatura</a></li>
+                    <li><a href="#contact">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <h2>Bem-vindo ao Acervo Digital</h2>
+        <p>Explore arquivos exclusivos para download com a nossa assinatura.</p>
+        <div class="cta">
+            <h3>Como funciona o sistema de planos?</h3>
+            <p>Oferecemos três tipos de planos: Básico, Intermediário e Premium. Cada plano dá acesso a uma quantidade diferente de downloads mensais. Escolha o plano que melhor se adapta às suas necessidades e comece a explorar nosso acervo digital.</p>
+            <a href="#pricing" class="cta-button">Veja os Planos</a>
+        </div>
+    </section>
+
+    <section id="pricing">
+        <h2>Planos de Assinatura</h2>
+        <div class="pricing-container">
+            <div class="plan">
+                <h3>Básico</h3>
+                <p>Acesso a 10 downloads por mês.</p>
+                <p>Preço: R$ 29,90</p>
+            </div>
+            <div class="plan">
+                <h3>Intermediário</h3>
+                <p>Acesso a 50 downloads por mês.</p>
+                <p>Preço: R$ 59,90</p>
+            </div>
+            <div class="plan">
+                <h3>Premium</h3>
+                <p>Acesso ilimitado aos arquivos.</p>
+                <p>Preço: R$ 99,90</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contato</h2>
+        <p>Para adquirir um pacote, preencha o formulário abaixo:</p>
+        <div class="form-container">
+            <iframe id="googleForm" src="https://docs.google.com/forms/d/e/1FAIpQLSevq83Fnik0onxrWBVmuN0zb4e7Punjyvf4Y_t3PGEo-gaUpw/viewform?embedded=true" frameborder="0" marginheight="0" marginwidth="0">Carregando…</iframe>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Acervo Digital. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
+```
+
+---
